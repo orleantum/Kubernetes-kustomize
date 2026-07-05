@@ -1,4 +1,4 @@
-<img width="568" height="99" alt="image" src="https://github.com/user-attachments/assets/c968501e-991b-4e09-891e-412101f7e779" /># Лаб 8. Kubernetes - kustomize
+# Лаб 8. Kubernetes - kustomize
 
 
 # Задание:
